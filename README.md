@@ -1,6 +1,6 @@
-# 🎙️ Real-time Voice Image Recognition App
+# 👁️ c4me - See For Me
 
-A powerful image recognition application that uses AI to analyze images and have **natural real-time voice conversations** about them. The app features WebRTC-based conversational AI with bidirectional audio streaming for truly natural interactions.
+An AI-powered visual assistant that helps you see and understand the world through real-time voice conversations. c4me (See For Me) uses advanced AI to analyze images and have **natural voice conversations** about what you're looking at, making visual information accessible through conversational AI.
 
 ## ✨ Key Features
 

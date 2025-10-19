@@ -84,10 +84,10 @@ export default function Home() {
         {/* Header */}
         <div className="text-center">
           <h1 className="text-4xl font-bold text-gray-900 mb-2">
-            🎙️ Real-time Voice Image Assistant
+            👁️ c4me - See For Me
           </h1>
           <p className="text-gray-600">
-            Capture an image and have a natural voice conversation about it
+            Your AI-powered visual assistant with real-time voice conversation
           </p>
         </div>
 
@@ -152,11 +152,14 @@ export default function Home() {
 
         {/* Footer */}
         <div className="text-center text-gray-500 text-sm mt-8">
+          <p className="font-semibold text-gray-700 mb-2">
+            👁️ c4me - See For Me
+          </p>
           <p>
             Powered by Gemini Vision AI & ElevenLabs Real-time Conversational AI
           </p>
           <p className="mt-1 text-xs">
-            WebRTC-based real-time voice communication
+            Making the visual world accessible through AI conversation
           </p>
         </div>
       </div>

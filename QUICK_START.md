@@ -1,6 +1,6 @@
-# Quick Start Guide
+# Quick Start Guide - c4me (See For Me)
 
-Get the Image Recognition App running in 5 minutes!
+Get c4me, your AI visual assistant, running in 5 minutes!
 
 ## Prerequisites Checklist
 

@@ -1,8 +1,8 @@
-# Image Recognition App - Project Summary
+# c4me (See For Me) - Project Summary
 
 ## Overview
 
-A production-ready image recognition application that combines AI-powered image analysis with voice interaction. Users can capture or upload images, then ask questions about them using voice or text input. The app provides three interaction modes: describe, find, and show (with animated videos).
+c4me (See For Me) is a production-ready AI-powered visual assistant that helps users understand the world through real-time voice conversations. Users can capture or upload images, and have natural voice conversations with an AI agent that understands what they're looking at.
 
 ## Project Status: ✅ Complete
 

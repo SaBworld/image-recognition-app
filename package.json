@@ -1,6 +1,6 @@
 {
-  "name": "image-recognition-app",
-  "version": "0.1.0",
+  "name": "c4me",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",

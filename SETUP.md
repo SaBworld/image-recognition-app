@@ -1,6 +1,6 @@
-# Setup Guide
+# Setup Guide - c4me (See For Me)
 
-This guide will walk you through setting up the Image Recognition App from scratch.
+This guide will walk you through setting up c4me, your AI-powered visual assistant, from scratch.
 
 ## Step 1: Get API Keys
 

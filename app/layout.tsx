@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Image Recognition App",
-  description: "AI-powered image recognition with voice interaction. Analyze images, find objects, and generate animated videos using Gemini, ElevenLabs, and fal.ai.",
+  title: "c4me - See For Me",
+  description: "AI-powered visual assistant with real-time voice conversation. Analyze images and have natural conversations about what you see using Gemini Vision AI and ElevenLabs.",
 };
 
 export default function RootLayout({
